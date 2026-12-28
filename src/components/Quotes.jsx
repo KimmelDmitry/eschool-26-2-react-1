@@ -25,11 +25,7 @@ export default function Quotes() {
       try {
         const response = await fetch(url, { signal: controller.signal })
         if (!response.ok) {
-          const details = await response.json().catch(() => null)
-          if (details?.error === 'missing_key') {
-            throw new Error('Для цитат добавь API_NINJAS_KEY в .env и перезапусти Vite.')
-          }
-          throw new Error(`Ошибка сервера (${response.status}). Попробуй ещё раз.`)
+          throw new Error(`Не удалось загрузить цитату (ошибка ${response.status}). Попробуй позже.`)
         }
 
         const [result] = await response.json()
