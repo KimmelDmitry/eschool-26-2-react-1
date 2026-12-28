@@ -95,3 +95,19 @@ label input { width: 17px; height: 17px; margin: 0; }
   line-height: 1;
   margin-bottom: 24px;
 }
+
+.widgets { display: grid; grid-template-columns: 2fr 3fr; gap: 20px; }
+.widgets section { min-width: 0; }
+.quotes { display: flex; flex-direction: column; }
+.quote-options { margin-top: auto; padding-top: 20px; display: flex; gap: 10px; }
+.quote-options select { flex: 1; }
+blockquote { margin: 0; }
+blockquote p { font: 20px/1.4 Georgia, serif; }
+cite { display: block; margin-top: 8px; }
+.error { color: #924827; }
+@media (max-width: 990px) {
+  .widgets { grid-template-columns: 1fr; gap: 0; }
+}
+@media (max-width: 540px) {
+  .quote-options { flex-direction: column; }
+}
