@@ -1,0 +1,10 @@
+header { padding: 24px 0; }
+.greeting { background: #dcefe5; padding: 32px; border-radius: 20px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.card { padding: 18px; border-radius: 14px; }
+.peach { background: #fce4d1; }
+.mint { background: #dcefe5; }
+.blue { background: #e0ecfa; }
+.pink { background: #f9e1e3; }
+.yellow { background: #faf0c8; }
+.lilac { background: #eae5f9; }

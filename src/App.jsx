@@ -1,9 +1,15 @@
-import './App.css'
 import Header from './components/Header'
-function App() {
+import Container from './components/Container'
+import './App.css'
 
+function App() {
   return (
-    <Header />
+    <>
+      <Header />
+      <main>
+        <Container />
+      </main>
+    </>
   )
 }
 
