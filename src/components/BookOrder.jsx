@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import BookCard from './BookCard'
+import { getBookPrice } from '../bookPrice'
 import DeliveryOptions from './DeliveryOptions'
 import GiftSection from './GiftSection'
 import OrderSummary from './OrderSummary'
@@ -42,8 +43,7 @@ export default function BookOrder() {
 
   const booksCount = books.reduce((sum, book) => sum + book.qty, 0)
   const booksPrice = books.reduce((sum, book) => {
-    const extra = book.type === 'paper' && book.cover === 'hard' ? 200 : 0
-    return sum + book.qty * (book.price + extra)
+    return sum + book.qty * getBookPrice(book)
   }, 0)
   const courier = delivery.method === 'courier'
   const total = booksPrice + (courier && delivery.giftWrap ? 100 : 0)

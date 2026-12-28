@@ -18,7 +18,7 @@ export default defineConfig(({ mode }) => {
             if (!env.API_NINJAS_KEY) {
               res.writeHead(503, { 'Content-Type': 'application/json' })
               res.end(JSON.stringify({ error: 'missing_key' }))
-              return false
+              return req.url
             }
           },
         },

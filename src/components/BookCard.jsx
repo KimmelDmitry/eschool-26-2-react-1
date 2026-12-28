@@ -1,5 +1,7 @@
+import { getBookPrice } from '../bookPrice'
+
 export default function BookCard({ book, onChange }) {
-  const { title, author, price, qty, type, cover } = book
+  const { title, author, qty, type, cover } = book
 
   return (
     <article className="panel book">
@@ -8,7 +10,7 @@ export default function BookCard({ book, onChange }) {
         <div>
           <h3>{title}</h3>
           <p>{author}</p>
-          <strong>{price + (type === 'paper' && cover === 'hard' ? 200 : 0)} ₽</strong>
+          <strong>{getBookPrice(book)} ₽</strong>
         </div>
       </div>
       <div className="options">
