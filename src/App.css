@@ -8,3 +8,70 @@ header { padding: 24px 0; }
 .pink { background: #f9e1e3; }
 .yellow { background: #faf0c8; }
 .lilac { background: #eae5f9; }
+
+.panel {
+  background: white;
+  padding: 22px;
+  border: 1px solid #dfe5dc;
+  border-radius: 18px;
+}
+
+input:not([type="checkbox"], [type="radio"]), select, textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d6dfd8;
+  border-radius: 9px;
+  padding: 10px;
+  background: white;
+  font-size: 15px;
+}
+
+input { accent-color: #19644f; }
+label { display: flex; align-items: center; gap: 7px; cursor: pointer; }
+label input { width: 17px; height: 17px; margin: 0; }
+.secondary, .quantity button { color: #155841; background: #eaf3ed; }
+
+.books, .order-panel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.book, .checkout, .delivery, .gift {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.book-info, .methods, .options, .quantity, .summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.book-info { flex: 1; }
+.book-info img { border-radius: 3px 6px 6px 3px; box-shadow: 2px 4px 7px #24382c25; }
+.book-info p, .quantity { color: #62726c; font-size: 14px; }
+.book-info strong { display: block; margin-top: 6px; font-size: 20px; }
+.options { gap: 8px; }
+.options select { padding: 10px 5px; font-size: 14px; }
+.options select:nth-child(2) { width: 120%; }
+.quantity, .summary { justify-content: space-between; }
+.quantity div { display: flex; align-items: center; gap: 12px; }
+.quantity span { min-width: 22px; text-align: center; font-weight: bold; color: #20372f; }
+.quantity button { width: 34px; padding: 2px; font-size: 20px; }
+.order-panel { margin-top: 16px; gap: 32px; }
+.summary strong { font-size: 23px; }
+.receipt { background: #dcefe5; padding: 20px; margin-top: 16px; border-radius: 14px; overflow-wrap: anywhere; }
+
+@media (max-width: 1020px) {
+  .books, .order-panel { grid-template-columns: 1fr 1fr; }
+  .checkout { grid-column: 1 / -1; }
+}
+
+@media (max-width: 690px) {
+  .books, .order-panel { grid-template-columns: 1fr; }
+  .panel { padding: 16px; }
+  .order-panel { gap: 22px; }
+  .methods { flex-wrap: wrap; }
+}

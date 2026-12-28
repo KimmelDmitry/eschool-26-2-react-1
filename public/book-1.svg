@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140">
+  <rect width="100" height="140" fill="#e7713d"/>
+  <circle cx="65" cy="68" r="26" fill="#ffdb8e"/>
+  <path fill="#ae402c" d="M0 75Q35 65 100 103V140H0Z"/>
+  <path fill="#542d31" d="M0 114Q50 84 100 83V140H0Z"/>
+  <path fill="#302b32" d="M0 99Q62 114 100 138V140H0Z"/>
+  <text x="50" y="33" fill="#fff2c7" font-family="Georgia" font-size="23" text-anchor="middle">ДЮНА</text>
+</svg>

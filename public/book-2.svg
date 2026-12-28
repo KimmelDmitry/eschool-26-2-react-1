@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140">
+  <rect width="100" height="140" fill="#202c48"/>
+  <circle cx="52" cy="65" r="32" fill="#f3cf80"/>
+  <path fill="#101426" d="M17 140L24 89 21 56 41 74Q50 71 60 74L81 56 78 89 88 140Z"/>
+  <path fill="#ffcc5e" d="M31 87Q42 85 45 93Q34 95 31 87M71 87Q60 85 57 93Q68 95 71 87"/>
+  <g fill="#f8dfac" font-family="Georgia" font-size="12" text-anchor="middle">
+    <text x="50" y="18">МАСТЕР И</text><text x="50" y="31">МАРГАРИТА</text>
+  </g>
+</svg>

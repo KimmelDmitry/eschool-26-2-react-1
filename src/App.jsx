@@ -1,5 +1,6 @@
 import Header from './components/Header'
 import Container from './components/Container'
+import BookOrder from './components/BookOrder'
 import './App.css'
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
       <Header />
       <main>
         <Container />
+        <BookOrder />
       </main>
     </>
   )
