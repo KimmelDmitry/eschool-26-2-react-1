@@ -85,3 +85,13 @@ label input { width: 17px; height: 17px; margin: 0; }
 @media (max-width: 450px) {
   .cards { grid-template-columns: 1fr; }
 }
+
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.controls button { padding: 10px 14px; }
+.timer [role="timer"] {
+  font-size: 58px;
+  font-variant-numeric: tabular-nums;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 24px;
+}
