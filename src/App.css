@@ -1,6 +1,6 @@
 header { padding: 24px 0; }
 .greeting { background: #dcefe5; padding: 32px; border-radius: 20px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .card { padding: 18px; border-radius: 14px; }
 .peach { background: #fce4d1; }
 .mint { background: #dcefe5; }
@@ -74,4 +74,14 @@ label input { width: 17px; height: 17px; margin: 0; }
   .panel { padding: 16px; }
   .order-panel { gap: 22px; }
   .methods { flex-wrap: wrap; }
+}
+
+.filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.search { display: flex; gap: 10px; margin: 14px 0; }
+.card p { font-size: 15px; margin-top: 6px; }
+@media (max-width: 850px) {
+  .filters { grid-template-columns: 1fr; gap: 0; }
+}
+@media (max-width: 450px) {
+  .cards { grid-template-columns: 1fr; }
 }

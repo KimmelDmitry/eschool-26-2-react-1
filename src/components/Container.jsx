@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import Greeting from './Greeting'
 import NameChangeButton from './NameChangeButton'
-import Card from './Card'
 
 const names = ['Дмитрий', 'Анна', 'Алексей', 'Мария', 'Никита', 'Ольга']
 
@@ -20,19 +19,9 @@ export default function Container() {
   }
 
   return (
-    <>
-      <section className="greeting">
-        <Greeting name={name} isChanged={isChanged} />
-        <NameChangeButton onNameChange={changeName} />
-      </section>
-      <section className="cards">
-        <Card title="Солнце" description="Звезда в центре нашей системы." color="yellow">Звезда</Card>
-        <Card title="Луна" description="Спутник Земли." color="blue" />
-        <Card title="Марс" description="Красная планета." color="peach">Планета</Card>
-        <Card title="Сатурн" description="Известен своими кольцами." color="lilac" />
-        <Card title="Земля" description="Наш дом." color="mint">Третья от Солнца</Card>
-        <Card title="Венера" description="Самая жаркая планета." color="pink" />
-      </section>
-    </>
+    <section className="greeting">
+      <Greeting name={name} isChanged={isChanged} />
+      <NameChangeButton onNameChange={changeName} />
+    </section>
   )
 }
